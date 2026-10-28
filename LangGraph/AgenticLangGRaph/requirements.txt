@@ -1,0 +1,12 @@
+pydantic
+langchain
+langsmith
+langgraph
+langchain-community
+langchain-core
+python-dotenv
+langchain-groq
+arxiv
+wikipedia
+langchain-tavily
+langchain-google-genai
