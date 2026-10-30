@@ -1,3 +1,4 @@
 .vscode
 Langchain/notex.txt
 .env
+.venv
